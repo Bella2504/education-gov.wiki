@@ -1,0 +1,3 @@
+Welcome to education project. It's a part of our HackYeah project implementation. Solution includes 3 pages with filtering. It supports mobile devices and two languages depending of browser settings(polish and english). 
+Unfortunately, personaliy test part is not ready (only filters' flow). Whole solution can be found in our interactive mockups.
+To build this project we used react and nextjs. Next js can be easily used to run also small backend api, but it's not ready yet. As for fe components we have used material ui.                      In addition, to run project new version of node js needed.
